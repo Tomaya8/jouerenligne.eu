@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${BASE_URL}/casino-en-ligne`,
+      url: `${BASE_URL}/casino-en-ligne/`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const casinoPages: MetadataRoute.Sitemap = casinos.map((c) => ({
-    url: `${BASE_URL}/casino-en-ligne/${c.slug}`,
+    url: `${BASE_URL}/casino-en-ligne/${c.slug}/`,
     lastModified: now,
     changeFrequency: "weekly",
     priority: 0.8,
