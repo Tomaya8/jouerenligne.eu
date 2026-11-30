@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import CasinoCard from "./components/CasinoCard";
 import Newsletter from "./components/Newsletter";
 import FAQ from "./components/FAQ";
 import { casinos } from "./data/casinos";
 import { blogArticles, newsArticles } from "./data/articles";
+
+// Home had no canonical; non-www is the site's single host (server redirect switched to non-www 2026-11-30).
+export const metadata: Metadata = {
+  alternates: { canonical: "https://jouerenligne.eu/" },
+};
 
 const homeFAQ = [
   {
